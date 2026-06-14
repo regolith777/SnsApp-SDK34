@@ -1,0 +1,16 @@
+{
+  "name": "Cordova Development Container",
+  "image": "alvrme/alpine-android:android-34-jdk17",
+"features": {
+    "git": "latest"
+},
+  "settings": {
+    "terminal.integrated.shell.linux": "/bin/bash"
+  },
+  "extensions": [
+    "ms-vscode.vscode-typescript-tslint-plugin",
+    "dbaeumer.vscode-eslint"
+  ],
+  "postCreateCommand": "apk update && apk add --no-cache nodejs npm && npm install",
+  "remoteUser": "root"
+}

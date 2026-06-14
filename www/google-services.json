@@ -1,0 +1,42 @@
+{
+  "project_info": {
+    "project_number": "1079787538281",
+    "firebase_url": "https://iland-45cc8.firebaseio.com",
+    "project_id": "iland-45cc8",
+    "storage_bucket": "iland-45cc8.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1079787538281:android:9a2ea877dc614db0",
+        "android_client_info": {
+          "package_name": "com.island_fantasy.app01"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1079787538281-co9usiiqoi27fvehd5udlc4qpge9fdp2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBu6UAW8NvvDunxoZkUoNS6nWxVbXI0Zg0"
+        }
+      ],
+      "services": {
+        "analytics_service": {
+          "status": 1
+        },
+        "appinvite_service": {
+          "status": 1,
+          "other_platform_oauth_client": []
+        },
+        "ads_service": {
+          "status": 2
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

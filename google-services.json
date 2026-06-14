@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "333409088422",
+    "project_id": "twopeace-b3709",
+    "storage_bucket": "twopeace-b3709.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:333409088422:android:ec14d52cba7c645f745567",
+        "android_client_info": {
+          "package_name": "top.twopeace.miraclehistory"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDyT7pSIE9daCu9m2C6TCZD9JIt1nId-uQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
